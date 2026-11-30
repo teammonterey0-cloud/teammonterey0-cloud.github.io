@@ -1,2 +1,2 @@
-# teammonterey0-cloud.github.io
-The Merch Desk
+# The Merch Desk
+Practical guides to custom merch, promo products and branded apparel by Casey Morgan.
